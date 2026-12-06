@@ -1,0 +1,7 @@
+# Imágenes y metadatos descargados
+descargas/
+
+# Ejecutables y resultados de compilación de Go
+*.exe
+*.test
+*.out
